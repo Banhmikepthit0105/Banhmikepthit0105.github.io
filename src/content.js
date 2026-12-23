@@ -5,7 +5,7 @@ export const profile = {
     { date: '12/2026', text: 'Verified, But Is It True? has been accepted to Findings of AAMAS 2027.' },
     { date: '09/2026', text: 'Received the Odon Vallet Scholarship 2026.', highlight: true },
     { date: '08/2026', text: 'Entity-Constrained CBCT Retrieval has been accepted at MICCAIW 2026 (ODIN Workshop).' },
-    { date: '05/2026', text: 'G-MORDA, my first first-author paper, has been accepted at KES 2026.' },
+    { date: '06/2026', text: 'G-MORDA, my first first-author paper, has been accepted at KES 2026.' },
   ],
   // Title links open on hover/click; `hiddenUrl` keeps a link without showing it (rename to `url` to restore); `fullAuthors` keeps the complete list when `authors` is shortened; `image` is a real figure, `art` is the drawn fallback in PaperArt.jsx.
   // `venue` spells the conference out in full. `ranks` holds the conference's rank ({ list, rank }), shown as colored tags; `track` (Findings, Workshop) is a tag too.

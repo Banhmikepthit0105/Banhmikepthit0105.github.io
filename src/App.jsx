@@ -21,7 +21,7 @@ function Authors({text}) {
   return text.split(/(Thanh Thai Nguyen|Thanh-Thai Nguyen|Thai Nguyen)/g).map((part,i) => /^(Thanh Thai Nguyen|Thanh-Thai Nguyen|Thai Nguyen)$/.test(part) ? <span className="author-self" key={i}>{part}</span> : part);
 }
 function Venue({paper}) {
-  return <p className="paper-venue">{paper.track && <span className="venue-tag is-track">{paper.track}</span>}{paper.ranks && <span className="venue-tag is-ranks">{paper.ranks.map(r => <span key={r.list} className={`rank rank-${r.rank === 'A*' ? 'top' : r.rank.toLowerCase()}`}>{r.list} {r.rank}</span>)}</span>}<span className="venue-name">{paper.venue}</span></p>;
+  return <><p className="paper-venue venue-name">{paper.venue}</p>{(paper.track || paper.ranks) && <p className="venue-tags">{paper.track && <span className="venue-tag is-track">{paper.track}</span>}{paper.ranks && <span className="venue-tag is-ranks">{paper.ranks.map(r => <span key={r.list} className={`rank rank-${r.rank === 'A*' ? 'top' : r.rank.toLowerCase()}`}>{r.list} {r.rank}</span>)}</span>}</p>}</>;
 }
 const projectIcons = { database: <Database size={22} weight="duotone"/>, food: <ForkKnife size={22} weight="duotone"/>, learning: <ChalkboardTeacher size={22} weight="duotone"/>, scroll: <Scroll size={22} weight="duotone"/>, game: <GameController size={22} weight="duotone"/> };
 function Empty({children}) { return <p className="empty">{children}</p>; }
