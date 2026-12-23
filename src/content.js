@@ -2,12 +2,14 @@
 export const profile = {
   // `hidden: true` keeps an entry here but leaves it off the site; delete the flag to restore it.
   news: [
+    { date: '2026', text: 'Verified, But Is It True? has been accepted to Findings of AAMAS 2027.' },
     { date: '2026', text: 'Received the Odon Vallet Scholarship 2026.', highlight: true },
     { date: '2026', text: 'G-MORDA, my first first-author paper, has been accepted at KES 2026.' },
     { date: '2026', text: 'Entity-Constrained CBCT Retrieval has been accepted at MICCAIW 2026 (ODIN Workshop).' },
   ],
   // Title links open on hover/click; `hiddenUrl` keeps a link without showing it (rename to `url` to restore); `fullAuthors` keeps the complete list when `authors` is shortened; `image` is a real figure, `art` is the drawn fallback in PaperArt.jsx.
   publications: [
+    { topic: 'Multi-Agent LLM Reasoning', title: 'Verified, But Is It True? Budgeted Fallible Verification in Multi-Agent LLM Reasoning', authors: 'Phat Bui, Thai Nguyen, Kha Dang, Thien Dao, Thanh Le', venue: 'Findings of AAMAS 2027.', badge: 'AAMAS 2027 Findings', image: '/assets/papers/verified-but-is-it-true.png' },
     { topic: 'Medical Imaging & Retrieval', title: 'Entity-Constrained CBCT Retrieval for Low-Resource Dental Record Completion', authors: 'Nhi Ngoc-Yen Nguyen*, Thai Nguyen*, et al. (*co-first authors)', fullAuthors: 'Nhi Ngoc-Yen Nguyen*, Thai Nguyen*, Kiet Huynh, Huy-Hieu Pham', venue: 'MICCAIW 2026 (ODIN Workshop).', distinction: 'First Place, MICCAI STSR Challenge', badge: 'MICCAIW 2026', art: 'cbct', image: '/assets/papers/cbct-retrieval.png' },
     { topic: 'Vision-Language Learning', title: 'G-MORDA: Graph-guided Compression with Locally Distinct Selection for Efficient VideoLLM Reasoning', url: 'https://www.sciencedirect.com/science/article/pii/S1877050926033302', authors: 'Thai Nguyen, Thanh Long Tran, Thanh Le', venue: 'KES 2026.', badge: 'KES 2026', art: 'gmorda', image: '/assets/papers/g-morda.png' },
     { topic: 'Vision-Language Learning', title: 'KWordinaryVQA: A Keyword-Driven Generative Visual Question Answering System for Culinary Exploration', url: 'https://aclanthology.org/2025.paclic-1.31/', authors: 'Huy Trieu, Thanh Thai Nguyen, Thanh Nghia Vo, Thinh Vuong Vo, Thanh Tu Dang, Tung Le', venue: 'PACLIC 2025.', badge: 'PACLIC 2025', art: 'kwordinaryvqa', image: '/assets/papers/kwordinaryvqa.png' },
