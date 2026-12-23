@@ -371,5 +371,16 @@ body{font-size:1rem;line-height:1.5}
 /* Short context line under an institution name. */
 .academic-content .education-row .education-note{font-size:.8rem;line-height:1.5;color:var(--muted);font-style:italic;margin:-.35rem 0 .45rem}
 
-/* Conference ranks under the venue: plain muted text, no color or chips. */
-.academic-content .venue-ranks{font-size:.82rem;line-height:1.6;color:var(--muted);margin:.15rem 0 0}
+/* Venue tags (reference: lpy.pxsec.cn): blue venue, violet track, then ranks A red, B amber, C green. */
+.academic-content .paper-venue{display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;margin-top:.3rem}
+.venue-tag{display:inline-flex;align-items:center;height:21px;padding:0 7px;border:1px solid;border-radius:5px;font-size:.72rem;font-weight:600;line-height:1;white-space:nowrap}
+.venue-tag.is-venue{color:#1e40af;background:#eff4ff;border-color:rgba(29,78,216,.16)}
+.venue-tag.is-track{color:#6d28d9;background:#f5f3ff;border-color:rgba(109,40,217,.18)}
+.venue-tag.is-rank-a{color:#b91c1c;background:#fef2f2;border-color:rgba(185,28,28,.18)}
+.venue-tag.is-rank-b{color:#b45309;background:#fffbeb;border-color:rgba(180,83,9,.2)}
+.venue-tag.is-rank-c{color:#0f766e;background:#f0fdfa;border-color:rgba(15,118,110,.2)}
+:root[data-theme="dark"] .venue-tag.is-venue{color:#a9c5ff;background:rgba(96,145,255,.14);border-color:rgba(96,145,255,.32)}
+:root[data-theme="dark"] .venue-tag.is-track{color:#cdb8ff;background:rgba(160,120,255,.14);border-color:rgba(160,120,255,.32)}
+:root[data-theme="dark"] .venue-tag.is-rank-a{color:#ffaaa5;background:rgba(248,113,113,.14);border-color:rgba(248,113,113,.32)}
+:root[data-theme="dark"] .venue-tag.is-rank-b{color:#f7cd7a;background:rgba(245,180,60,.14);border-color:rgba(245,180,60,.32)}
+:root[data-theme="dark"] .venue-tag.is-rank-c{color:#83dccf;background:rgba(45,190,170,.14);border-color:rgba(45,190,170,.32)}
