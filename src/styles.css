@@ -370,3 +370,17 @@ body{font-size:1rem;line-height:1.5}
 
 /* Short context line under an institution name. */
 .academic-content .education-row .education-note{font-size:.8rem;line-height:1.5;color:var(--muted);font-style:italic;margin:-.35rem 0 .45rem}
+
+/* 2026-12-23: conference ranks under the venue. Rank A uses the award gold, other ranks stay neutral. */
+.venue-ranks{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:.45rem}
+.rank-chip{display:inline-flex;align-items:stretch;border:1px solid var(--rank-line);border-radius:6px;overflow:hidden;font-size:.72rem;line-height:1.7;white-space:nowrap}
+.rank-list{padding:1px 8px;color:var(--muted);font-weight:600}
+.rank-value{min-width:26px;padding:1px 8px;text-align:center;font-weight:800;color:var(--text);background:var(--surface);border-left:1px solid var(--rank-line)}
+.rank-chip.is-top{border-color:var(--rank-top)}
+.rank-chip.is-top .rank-list{background:var(--award-bg);color:var(--award-ink)}
+.rank-chip.is-top .rank-value{background:var(--rank-top);border-left-color:var(--rank-top);color:var(--rank-top-ink)}
+.rank-note{font-size:.76rem;line-height:1.5;color:var(--muted)}
+.academic-content .rank-source{font-size:.76rem;line-height:1.6;color:var(--muted);margin:0 0 .6rem}
+.rank-source a{color:var(--paper-link)}
+:root[data-theme="mono"]{--rank-line:#d5dade;--rank-top:#8f6508;--rank-top-ink:#fff}
+:root[data-theme="dark"]{--rank-line:#35505c;--rank-top:#f0cb69;--rank-top-ink:#07131b}

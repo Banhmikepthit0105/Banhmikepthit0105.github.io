@@ -17,7 +17,7 @@ The earlier profile UI is preserved under `reference/previous-profile/`.
 
 
 ## Paper thumbnails
-Each publication accepts `badge` (short venue, e.g. `KES 2026`), `art` (`gmorda`, `kwordinaryvqa`, `flamereavers` — drawings in `src/PaperArt.jsx`), optional `image` (`/assets/papers/<file>.png`, overrides `art`; 16:10 works best), and optional `links` (`[{ label, url }]`). Projects accept `icon` (`database`, `food`, `learning`, `scroll`).
+Each publication accepts `badge` (short venue, e.g. `KES 2026`), optional `ranks` (`[{ list: 'CORE', rank: 'A' }]`) with `rankNote` for workshop or Findings papers, `art` (`gmorda`, `kwordinaryvqa`, `flamereavers` — drawings in `src/PaperArt.jsx`), optional `image` (`/assets/papers/<file>.png`, overrides `art`; 16:10 works best), and optional `links` (`[{ label, url }]`). Projects accept `icon` (`database`, `food`, `learning`, `scroll`).
 
 ## Blog & Notes: edit with a web UI (Pages CMS)
 
