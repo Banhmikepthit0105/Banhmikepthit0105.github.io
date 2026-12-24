@@ -39,14 +39,13 @@ export const profile = {
   ],
   // Dates use MM/YYYY and appear at the right of each award.
   awards: [
-    { date: '12/2026', title: 'Academic Excellence Scholarship (Summer 2026)', issuer: 'University of Science, VNU-HCM', description: 'Merit scholarship awarded for outstanding academic results.' },
+    { date: '12/2026', title: 'Academic Excellence Scholarship (Summer 2026)', issuer: 'University of Science, VNU-HCM', description: 'Awarded for a top-20 GPA in the academic year.' },
     { date: '11/2026', title: 'Excellent Student Research Award in Science and Technology', issuer: 'University of Science, VNU-HCM' },
     { title: 'Odon Vallet Scholarship', featured: true, issuer: 'Rencontres du Vietnam', url: 'https://www.fondationvallet.org/bourses/vietnam/', description: 'Awarded twice, at two stages of study.',
       rounds: [
         { date: '09/2026', stage: 'University', description: 'Awarded to outstanding students across Vietnam, with separate selections for the South and the North; received in the Southern round. One of the top 30 awardees at HCMUS and one of 7 in the Faculty of Information Technology.' },
         { date: '08/2022', stage: 'High school', description: 'Awarded to top students across Southern Vietnam. One of 5 awardees at the school, for the most outstanding academic achievement in the school.' },
       ] },
-    { date: '09/2026', title: 'Academic Excellence Scholarship (2026)', issuer: 'University of Science, VNU-HCM', description: 'Merit scholarship awarded for outstanding academic results.' },
     { date: '08/2026', title: 'Outstanding Thesis (10/10)', description: 'Outstanding thesis performance with a maximum score of 10/10.' },
     { date: '2026', title: 'First Place, MICCAI STSR Challenge', issuer: 'MICCAI 2026', description: 'Winning solution in the STSR Challenge at MICCAI 2026.' },
     { date: '01/2026', title: 'Dean’s List, Academic Year 2024-2025', featured: true, issuer: 'Faculty of Information Technology, University of Science, VNU-HCM', description: 'Highest GPA on the Faculty of Information Technology Dean’s List; recognizes the top 5% in academic performance.' },
