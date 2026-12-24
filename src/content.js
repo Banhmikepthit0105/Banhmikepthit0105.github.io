@@ -39,7 +39,8 @@ export const profile = {
   ],
   // Dates use MM/YYYY and appear at the right of each award.
   awards: [
-    { date: '11/2026', title: 'Student Research Award in Science and Technology, Excellent Level', issuer: 'University of Science, VNU-HCM', description: 'Team award with Thanh Long Tran for outstanding student research in Academic Year 2025-2026.' },
+    { date: '12/2026', title: 'Academic Excellence Scholarship (Summer 2026)', issuer: 'University of Science, VNU-HCM', description: 'Merit scholarship awarded for outstanding academic results.' },
+    { date: '11/2026', title: 'Excellent Student Research Award in Science and Technology', issuer: 'University of Science, VNU-HCM' },
     { title: 'Odon Vallet Scholarship', featured: true, issuer: 'Rencontres du Vietnam', url: 'https://www.fondationvallet.org/bourses/vietnam/', description: 'Awarded twice, at two stages of study.',
       rounds: [
         { date: '09/2026', stage: 'University', description: 'Awarded to outstanding students across Vietnam, with separate selections for the South and the North; received in the Southern round. One of the top 30 awardees at HCMUS and one of 7 in the Faculty of Information Technology.' },
