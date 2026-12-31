@@ -397,3 +397,8 @@ body{font-size:1rem;line-height:1.5}
 .identity .name-zh{font-family:var(--font),"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;font-size:.92em;font-weight:600}
 /* Phones: the name goes under the portrait, where it has room for one line. */
 @media(max-width:520px){.identity .portrait{float:none;display:block;margin:0 0 16px}}
+
+/* Centers within one position. */
+.work-units{list-style:disc;padding-left:20px;margin:.45rem 0 .55rem;font-size:.92rem;color:var(--list-text)}
+.work-units li{margin-bottom:.25rem}
+.work-unit-period{margin-left:.6rem;font-size:.85em;color:var(--muted);white-space:nowrap}
