@@ -29,7 +29,7 @@ function Profile() {
   return <div className="profile-layout">
     <aside className="identity">
       <img className="portrait" src="/assets/thomas-ng-portrait.jpg" alt="Nguyen Thanh Thai"/>
-      <h2>Nguyen Thanh Thai</h2><p className="alias">Thomas NG</p>
+      <h2>Nguyen Thanh Thai <span className="name-zh" lang="zh-Hans">(阮成泰)</span></h2><p className="alias">Thomas NG</p>
       <p className="identity-description">Research Assistant at the <span className="nowrap">VinUni-Illinois Smart Health Center</span> (VISHC).</p>
       <div className="identity-links">
         <p className="location" title="Hometown"><House size={16} weight="fill" aria-hidden="true"/><span>Cao Lanh, Dong Thap, Vietnam</span></p>
