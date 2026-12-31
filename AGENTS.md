@@ -61,4 +61,4 @@ Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts
 
 - 2026-12-23 (b): Full conference names use Source Serif 4 italic (self-hosted in `public/assets/fonts/`) in a softer gray, supersedes "venues are plain (not italic)". Only this line uses the serif.
 - 2026-12-23 (c): News dates use MM/YYYY, newest first. Education comes before Awards. The owner wants Awards kept in full (do not group or trim the high-school awards).
-- 2026-12-31: The owner was RA at VISHC 05/2026 - 11/2026 and has been RA at the Center for Environmental Intelligence (CEI), VinUniversity since 11/2026. About says "Research Assistant at VinUniversity (VinUni)". Do not invent the CEI supervisor, topic or arrangement.
+- 2026-12-31: The owner was RA at VISHC 05/2026 - 11/2026 and has been RA at the Center for Environmental Intelligence (CEI), VinUniversity since 11/2026. Both roles are with Prof. Kok-Seng Wong. About and the sidebar say only "Research Assistant at VinUni"; center names belong in Work Experience. Do not invent the CEI topic or arrangement.
