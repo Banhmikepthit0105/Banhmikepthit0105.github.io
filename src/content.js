@@ -18,7 +18,8 @@ export const profile = {
     { topic: 'Information Retrieval & NLP', title: 'Flame Reavers@ALQAC 2025: Integrating Learned Rankers and LLM Reasoning in a Dynamic Hybrid Architecture for Legal Retrieval', url: 'https://kse2025.kse-conferences.org/wp-content/uploads/sites/10/2025/10/kse-2025-proceedings.pdf', authors: 'Huy Trieu, Dang-Phuong-Nam Doan, Anh-Kiet Nguyen, Thanh-Thai Nguyen, Thanh-Nghia Vo, Tung Le, Huy Tien Nguyen', venue: 'International Conference on Knowledge and Systems Engineering', distinction: 'First Place, ALQAC 2025 Retrieval Task', badge: 'KSE 2025', art: 'flamereavers', image: '/assets/papers/flame-reavers.png' },
   ],
   experience: [
-    { period: '05/2026 - Present', role: 'Research Assistant', organization: 'VinUni-Illinois Smart Health Center (VISHC)', arrangement: 'Remote · Prof. Kok-Seng Wong', description: 'Research on LoRA adaptation for vision-language-action (VLA) models and robot learning.' },
+    { period: '11/2026 - Present', role: 'Research Assistant', organization: 'Center for Environmental Intelligence (CEI), VinUniversity' },
+    { period: '05/2026 - 11/2026', role: 'Research Assistant', organization: 'VinUni-Illinois Smart Health Center (VISHC)', arrangement: 'Remote · Prof. Kok-Seng Wong', description: 'Research on LoRA adaptation for vision-language-action (VLA) models and robot learning.' },
     { period: '05/2025 - 05/2026', role: 'Undergraduate Student Researcher', organization: 'University of Science, VNU-HCM', arrangement: 'Part-time', description: ['Advisor: Dr. Thanh Le (HCMUS).', 'Topics: efficient deep learning, knowledge graphs, and graph learning.', 'Thesis: Optimizing large vision-language models for efficient video reasoning via visual token compression.'] },
   ],
   education: [
